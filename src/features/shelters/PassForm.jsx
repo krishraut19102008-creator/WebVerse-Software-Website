@@ -89,6 +89,7 @@ export default function PassForm({ incidentId = null, initialLocation = null }) 
             </p>
           )}
           <div className="flex justify-center">
+            <p className="text-xs break-all">{result.pass.id}</p>
             <QRCodeSVG value={result.pass.id} size={200} />
           </div>
           <p className="text-xs text-gray-500">Show this QR code at the gate.</p>
